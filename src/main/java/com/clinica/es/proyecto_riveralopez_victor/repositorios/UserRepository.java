@@ -1,5 +1,14 @@
 package com.clinica.es.proyecto_riveralopez_victor.repositorios;
 
-public class UserRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
+import com.clinica.es.proyecto_riveralopez_victor.modelo.User;
+
+
+
+@Repository
+public interface UserRepository extends JpaRepository<User, Long> {
+
+	User findByEmail(String email);
 }
