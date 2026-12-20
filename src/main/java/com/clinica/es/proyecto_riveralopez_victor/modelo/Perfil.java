@@ -1,5 +1,9 @@
 package com.clinica.es.proyecto_riveralopez_victor.modelo;
 
-public class Perfil {
-
+public enum Perfil {
+	INVITADO, 
+	SECRETARIADO, 
+	ENFERMERIA, 
+	CIRUGIA, 
+	ADMIN
 }
